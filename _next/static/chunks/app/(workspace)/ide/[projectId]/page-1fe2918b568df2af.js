@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[159],{2447:(e,s,t)=>{"use strict";t.d(s,{IdeProjectClient:()=>c});var n=t(5155),r=t(3840);function c(e){let{projectId:s}=e;return(0,n.jsx)(r.M,{projectId:s},s)}},4885:(e,s,t)=>{Promise.resolve().then(t.bind(t,2447))}},e=>{e.O(0,[79,932,619,115,112,481,840,441,255,358],()=>e(e.s=4885)),_N_E=e.O()}]);
